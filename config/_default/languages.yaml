@@ -20,3 +20,23 @@ en:
 #      - name: 传
 #        url: '#about'
 #        weight: 1
+#es:
+#  locale: es-AR
+#  languageName: Español
+#  contentDir: content/es
+#  title: El señor de los datillos
+#  weight: 1
+
+#en:
+#  locale: en-us
+#  languageName: English
+#  contentDir: content/en
+#  title: My personal website
+#  weight: 2
+ 
+#fr:
+#  locale: fr-FR
+#  languageName: Français
+#  contentDir: content/fr
+#  title: Mon site personnel
+#  weight: 3

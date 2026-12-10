@@ -2,32 +2,43 @@ schema: hugoblox/author/v1
 slug: me
 is_owner: true
 name:
-  display: 吳健雄
-  given: Shiung Wu
-  family: Chien
-  pronunciation: Chien Shiung Wu
-  pronouns: she/her
+  display: Franco Branco
+  given: Franco
+  family: Branco
+  alternate: ''  
+  pronunciation: '' 
+  #pronouns: he/him
+postnominals:
+  - Lic.
 status:
   icon: "☕️"
-role: Professor of Artificial Intelligence
-bio: My research interests include distributed robotics, mobile computing and
-  programmable matter.
+role: Científico de Datos
+bio: |
+  Científico de datos apasionado por aprender y resolver problemas del mundo real. Considero que la ciencia de datos es una herramienta poderosa para mejorar la toma de decisiones y generar impacto positivo en la sociedad
+  Con enfoque en datos geoespaciales, actualmente estoy avocado a la bioinformática y la salud, aunque me interesa la visión por computadora y la ética de la IA. 
+  Me considero un aprendiz constante, siempre buscando nuevas formas de aplicar mis habilidades y conocimientos para resolver problemas complejos.
+
 affiliations:
-  - name: Stanford University
-    url: https://www.stanford.edu/
+  - name: freelance
+    #url: https://ai.meta.com/
+
 links:
   - icon: at-symbol
-    url: mailto:your-email@example.com
+    url: mailto:franb2289@gmail.com
     label: E-mail Me
-  - icon: brands/x
-    url: https://x.com/GoOwnable
-  - icon: brands/instagram
-    url: https://www.instagram.com/
+  - icon: brands/github
+    url: https://github.com/franbe
+  - icon: brands/gitlab
+    url: https://gitlab.com/franb22/
   - icon: brands/linkedin
-    url: https://www.linkedin.com/
-  - icon: academicons/cv
-    url: uploads/resume.pdf
-    label: Download my resume
-  - icon: rss
-    url: ./blog/index.xml
-    label: Subscribe to my blog via RSS feed
+    url: https://www.linkedin.com/in/franco-brancatto-profile
+  - icon: academicons/orcid
+    url: https://orcid.org/0009-0008-4748-9655
+
+interests:
+  - Bioinformática
+  - Análisis de datos de salud
+  - Visión por computadora
+  - Análisis geoespacial
+  
+

@@ -4,8 +4,8 @@
 # This file is formatted using YAML syntax - learn more at https://learnxinyminutes.com/docs/yaml/
 
 # Website name (set in params.yaml under hugoblox.branding.name)
-title: ''
-baseURL: 'https://example.com/' # Website URL
+title: 'The Data Rabbit' # Website title
+baseURL: 'https://datarabbit.com/' # Website URL
 
 ############################
 ## PAGE OPTIONS
@@ -58,9 +58,9 @@ outputs:
   home: [HTML, RSS, headers, redirects, backlinks]
   section: [HTML, RSS]
 imaging:
-  resampleFilter: lanczos
+  resampleFilter: Lanczos
   quality: 90
-  anchor: smart
+  anchor: Smart
   hint: picture
 timeout: 600000
 taxonomies:
@@ -80,6 +80,29 @@ related:
       weight: 70
 security:
   _merge: deep
+  enableInlineShortcodes: false
+  exec:
+    allow:
+      - '^(dart-)?sass(-embedded)?$'
+      - '^go$'
+      - '^npx$'
+      - '^node$'
+      - '^postcss$'
+      - '^babel$'
+      - '^pandoc$'
+      - '^tailwindcss$'
+    osEnv:
+      - '(?i)^((HTTPS?|NO)_PROXY|PATH(EXT)?|APPDATA|TE?MP|TERM|GO\w+|(XDG_CONFIG_)?HOME|USERPROFILE|SSH_AUTH_SOCK|DISPLAY|LANG|SYSTEMROOT)$'
+  funcs:
+    getenv:
+      - '^HUGO_'
+      - '^CI$'
+  http:
+    methods:
+      - '(?i)GET|POST'
+    urls:
+      - '.*'
+
 sitemap:
   _merge: deep
 minify:
